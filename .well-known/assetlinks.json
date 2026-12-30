@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.rushera.tapw",
-        "sha256_cert_fingerprints": ["8E:0C:24:1C:C5:1E:93:4C:17:B4:15:31:9E:34:61:98:F1:17:5C:65:FE:FA:B3:3D:FB:63:C7:41:63:41:12:03,49:FB:1C:5D:60:2E:D8:2E:C3:5F:06:FB:5F:13:19:5E:4C:25:5D:A4:B7:90:2E:32:9B:EC:2D:9A:53:89:DA:36"]
+        "sha256_cert_fingerprints": ["8E:0C:24:1C:C5:1E:93:4C:17:B4:15:31:9E:34:61:98:F1:17:5C:65:FE:FA:B3:3D:FB:63:C7:41:63:41:12:03","49:FB:1C:5D:60:2E:D8:2E:C3:5F:06:FB:5F:13:19:5E:4C:25:5D:A4:B7:90:2E:32:9B:EC:2D:9A:53:89:DA:36"]
       }
     }]
